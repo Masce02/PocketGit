@@ -1,0 +1,6 @@
+{
+  "name": "PocketGit",
+  "description": "An Android application that clones, visualizes, and synchronizes GitHub repositories in real-time to a local folder accessible by other apps.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
